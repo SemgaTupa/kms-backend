@@ -29,6 +29,7 @@ db.defaults({
   ],
   comments: [],
   favorites: [],
+  bots: [],
 }).write();
 
 module.exports = db;
